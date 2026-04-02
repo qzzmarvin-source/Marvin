@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Diário X1-X4</title>
+
+<style>
+body {
+    font-family: Arial;
+    margin: 0;
+    background: url(https://th.bing.com/th/id/OIP.yZBCGZp62b_mvKN5Ok3NdQHaEJ?w=326&h=183&c=7&r=0&o=7&pid=1.7&rm=3) no-repeat center center;
+    background-size: cover;
+    background-attachment: fixed;
+    image-rendering: auto;
+    color: white;
+}
+
+/* FUNDO ESCURO (AGORA MAIS CLARO PRA VER A IMAGEM) */
+.overlay {
+    background: rgba(0,0,0,0.6);
+    min-height: 100vh;
+}
+
+/* HEADER */
+header {
+    padding: 20px;
+    text-align: center;
+    font-size: 32px;
+    font-weight: bold;
+    color: #ff2e2e;
+    text-shadow: 0 0 10px red, 0 0 20px red;
+}
+
+/* MENU */
+nav {
+    display: flex;
+    justify-content: center;
+    background: #111;
+    flex-wrap: wrap;
+}
+
+nav button {
+    background: #1a1a1a;
+    border: 1px solid red;
+    color: white;
+    padding: 12px 20px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+nav button:hover {
+    background: red;
+    transform: scale(1.1);
+}
+
+/* SEÇÕES */
+.section {
+    display: none;
+    padding: 20px;
+}
+
+.active {
+    display: block;
+}
+
+/* CARD */
+.card {
+    background: rgba(20,20,20,0.85);
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px red;
+    margin: 20px auto;
+    max-width: 800px;
+}
+
+/* BOTÃO WHATSAPP */
+.whatsapp {
+    display: block;
+    background: #25d366;
+    color: white;
+    padding: 12px;
+    text-align: center;
+    margin-top: 10px;
+    text-decoration: none;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.whatsapp:hover {
+    background: #1ebe5d;
+}
+</style>
+
+<script>
+function abrirAba(nome) {
+    let secoes = document.getElementsByClassName("section");
+    for (let i = 0; i < secoes.length; i++) {
+        secoes[i].classList.remove("active");
+    }
+    document.getElementById(nome).classList.add("active");
+}
+</script>
+
+</head>
+
+<body>
+
+<div class="overlay">
+
+<header>🔥 Diário X1-X4 🔥</header>
+
+<nav>
+<button onclick="abrirAba('descricao')">Descrição</button>
+<button onclick="abrirAba('regras')">Regras</button>
+<button onclick="abrirAba('analise')">Análise</button>
+<button onclick="abrirAba('valores')">Valores</button>
+<button onclick="abrirAba('contato')">Contato</button>
+</nav>
+
+<div id="descricao" class="section active">
+<div class="card">
+<h2>Descrição</h2>
+<p>Seja bem-vindo à maior vitrine de talentos do Free Fire!</p>
+
+<p>Nossa organização foca no alto desempenho e na seriedade. Aqui, o objetivo é transformar players em lendas.</p>
+
+<ul>
+<li>X1: Treine sua mira e reflexo no limite.</li>
+<li>X4: Estratégia, call afinada e teamplay.</li>
+<li>Foco: Evolução constante e visibilidade.</li>
+</ul>
+
+<p>🚀 Onde os amadores treinam e os profissionais se destacam. Agende seu horário!</p>
+</div>
+</div>
+
+<div id="regras" class="section">
+<div class="card">
+<h2>Regras</h2>
+
+<ul>
+<li>Full UMP e XM8</li>
+<li>Sem bugar kit</li>
+<li>Sem subir em casas ou plataformas</li>
+<li>Personagens: Alok, Kelly, Maxim e Moco</li>
+<li>Pet: Mestre Trigo</li>
+<li>Nível mínimo: 15</li>
+<li>Mobilador deve dar vantagem (capa 3 ou 1 round)</li>
+</ul>
+</div>
+</div>
+
+<div id="analise" class="section">
+<div class="card">
+<h2>Regras da Análise</h2>
+
+<p>As análises são feitas para detectar cheats e programas ilegais.</p>
+
+<ul>
+<li>5 minutos para entrar na call</li>
+<li>2 minutos para pedir tela</li>
+<li>Máximo 2 pedidos de tela</li>
+<li>Obrigatório replay</li>
+<li>VPN = W.O (com exceções)</li>
+<li>Root ou modificações = W.O</li>
+<li>Reiniciar celular após partida = W.O</li>
+</ul>
+
+<p><b>IMPORTANTE:</b> Iphone em black = W.O (somente poderá jogar se gravar tela da partida inteira)</p>
+</div>
+</div>
+
+<div id="valores" class="section">
+<div class="card">
+<h2>Valores</h2>
+
+<p>X1 - Inscrição: R$7,50 | Premiação: R$50 | 12 vagas</p>
+<p>X2 - Inscrição: R$7,50 | Premiação: R$50 | 12 vagas</p>
+<p>X3 - Inscrição: R$7,50 | Premiação: R$50 | 12 vagas</p>
+<p>X4 - Inscrição: R$7,50 | Premiação: R$50 | 12 vagas</p>
+
+<p><b>OBS:</b> Apostas maiores falar com ADM.</p>
+<p><b>OBS:</b> Para fazer sua inscrição fale diretamente com os ADM´s</p>
+</div>
+</div>
+
+<div id="contato" class="section">
+<div class="card">
+<h2>Contato</h2>
+
+<p>Grupo WhatsApp:</p>
+<a class="whatsapp" href="https://chat.whatsapp.com/FEP4x2KXc2oAGEWXoyfrBj" target="_blank">
+Entrar no Grupo
+</a>
+
+<p>📞 +55 95 99140-8219</p>
+<p>📞 +55 95 99138-3414</p>
+
+</div>
+</div>
+
+</div>
+
+</body>
+</html>
